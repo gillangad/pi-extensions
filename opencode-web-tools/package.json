@@ -1,0 +1,21 @@
+{
+  "name": "pi-opencode-web-tools",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Pi extension that ports opencode websearch and webfetch tools",
+  "dependencies": {
+    "html-to-text": "^9.0.5",
+    "turndown": "^7.2.1"
+  },
+  "peerDependencies": {
+    "@mariozechner/pi-ai": "*",
+    "@mariozechner/pi-coding-agent": "*",
+    "@sinclair/typebox": "*"
+  },
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  }
+}
